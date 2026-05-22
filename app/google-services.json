@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "286579582703",
+    "project_id": "brainbuilder-6b8b0",
+    "storage_bucket": "brainbuilder-6b8b0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286579582703:android:f8d7fdcacd8e1cda7b1d1a",
+        "android_client_info": {
+          "package_name": "com.example.brain_builder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3LeYOUTUZKL8KeoNdllYTXrrWyC8h9xk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
